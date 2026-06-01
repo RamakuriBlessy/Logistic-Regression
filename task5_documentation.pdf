@@ -1,0 +1,20 @@
+Task 5: Logistic Regression
+
+Objective:
+To build a Logistic Regression model for binary classification using the Breast Cancer dataset.
+
+Tools Used:
+Python, Pandas, Scikit-learn
+
+Dataset:
+Breast Cancer dataset (breast_cancer.csv)
+
+Methodology:
+The dataset was loaded and cleaned. The target variable was converted into binary format. Data
+was split into training and testing sets. Logistic Regression model was trained and evaluated.
+
+Results:
+The model achieved high accuracy (around 95% or above).
+
+Conclusion:
+Logistic Regression successfully classified the dataset with strong performance.
